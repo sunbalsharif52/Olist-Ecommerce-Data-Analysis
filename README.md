@@ -2,7 +2,8 @@
 
 End-to-end exploratory data analysis, customer segmentation (RFM), and business performance reporting on the Brazilian E-Commerce Public Dataset by Olist.
 
-![Executive Dashboard]<img width="6430" height="5256" alt="olist_executive_dashboard_final" src="https://github.com/user-attachments/assets/d86975bb-06b1-43c1-92b1-88954afa1db7" />
+![Executive Dashboard]
+<img width="6430" height="5256" alt="olist_executive_dashboard_final" src="https://github.com/user-attachments/assets/d86975bb-06b1-43c1-92b1-88954afa1db7" />
 
 
 ---
