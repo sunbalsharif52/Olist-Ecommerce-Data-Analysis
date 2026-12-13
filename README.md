@@ -10,7 +10,8 @@ This project transforms nine relational e-commerce datasets into validated analy
 
 ## Executive Dashboard
 
-![Olist Executive Dashboard](outputs/figures/olist_executive_dashboard_final.png)
+![Olist Executive Dashboard]<img width="6430" height="5256" alt="olist_executive_dashboard_final" src="https://github.com/user-attachments/assets/8e27354d-3319-4bcd-88ce-e386eb17fc16" />
+
 
 ## Key Performance Indicators
 
