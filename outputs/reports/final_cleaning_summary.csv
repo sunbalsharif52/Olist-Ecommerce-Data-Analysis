@@ -1,0 +1,10 @@
+﻿Dataset,Original Rows,Cleaned Rows,Net Row Reduction,Remaining Duplicates,Remaining Missing Values
+Customers,99441,99441,0,0,0
+Geolocation,1000163,738332,261831,0,0
+Order Items,112650,112650,0,0,0
+Order Payments,103886,103886,0,0,2
+Order Reviews,100000,100000,0,0,0
+Orders,99441,99441,0,0,4908
+Products,32951,32951,0,0,1842
+Sellers,3095,3095,0,0,0
+Category Translation,71,74,-3,0,0

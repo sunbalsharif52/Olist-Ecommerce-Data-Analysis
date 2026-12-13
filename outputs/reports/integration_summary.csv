@@ -1,0 +1,8 @@
+﻿Dataset,Total Rows,Total Columns,Duplicate Rows,Missing Values
+Orders Master,99441,16,0,4908
+Sales Master,112650,34,0,8552
+Payments Master,103886,20,0,5197
+Reviews Master,100000,22,0,4941
+Geolocation Master,19015,3,0,0
+Customers Geo,99441,7,0,556
+Sellers Geo,3095,6,0,14
